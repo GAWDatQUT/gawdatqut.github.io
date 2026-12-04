@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gawdatqut.github.io/sitemap.xml
